@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+     function GotoTable1( imagename ){
+    var div= document.getElementById('Tableau');
+    div.style.backgroundImage="url('" + imagename + "')";        
+  div.style.backgroundSize = "cover";
+         div.style.backgroundPosition = "center";
+         div.style.paddingTop = "50px";
+                     div.innerHTML = "Bonjour Neymar";
+
+
+
+     }
+        function GotoTable2( imagename ){
+    var div= document.getElementById('Tableau');
+    div.style.backgroundImage="url('" + imagename + "')";        
+  div.style.backgroundSize = "cover";
+         div.style.backgroundPosition = "center";
+         div.style.paddingTop = "50px";
+                     div.innerHTML = "Bonjour Mbappe";
+
+
+
+     }
+        function GotoTable3( imagename ){
+    var div= document.getElementById('Tableau');
+    div.style.backgroundImage="url('" + imagename + "')";        
+  div.style.backgroundSize = "cover";
+         div.style.backgroundPosition = "center";
+         div.style.paddingTop = "50px";
+                     div.innerHTML = "Bonjour Messi";
+
+
+
+     }
+         function reset(  ){
+   var div = document.getElementById('Tableau');
+            div.style.backgroundImage = "none";
+            div.innerHTML = "Hover over an image below";
+             div.textAlign="center";
+
+
+     }
+        
+    </script>
+</head>
+<body>
+    <div id="Tableau"></div>
+   
+ <img src="Ney.jpg" alt="photo de neymar" id="img1" onmouseover="GotoTable1('Ney.jpg')" onmouseleave="reset()">
+  <img src="Mbappe.jpg" alt="photo de neymar" id="img2" onmouseover="GotoTable1('Mbappe.jpg')" onmouseleave="reset()">
+ <img src="messi.jpg" alt="photo de neymar" id="img3" onmouseover="GotoTable3('messi.jpg')" onmouseleave="reset()">
+
+    
+  
+  
+    <script>
+        var x=document.getElementById('Tableau');
+        x.style.border="3px solid black";
+        x.style.width="700px";
+       
+        x.style.textAlign="center"; 
+         x.style.height="550px";
+        x.style.marginLeft="200px";
+        x.style.background="violet";  
+
+
+        var X1=document.getElementById('img1');
+         X1.style.border="3px solid black";
+        X1.style.width="100px";
+       
+        X1.style.marginLeft="70px";
+        X1.style.marginTop="50px";
+
+         var X2=document.getElementById('img2');
+         X2.style.border="3px solid black";
+        X2.style.width="100px";
+       
+        X2.style.marginLeft="70px";
+        X2.style.marginTop="50px";
+
+         var X3=document.getElementById('img3');
+         X3.style.border="3px solid black";
+        X3.style.width="100px";
+       
+        X3.style.marginLeft="70px";
+        X3.style.marginTop="50px";
+
+
+
+
+  
+
+    </script>
+
+
+
+</body>
+</html>
